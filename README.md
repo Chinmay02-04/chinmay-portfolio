@@ -1,4 +1,4 @@
-# Chinmay – Personal Portfolio Website
+<h1 align="center">Chinmay – Personal Portfolio Website</h1>
 
 <p align="center">
   <strong>A Java Spring Boot Portfolio Website</strong>
