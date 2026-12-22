@@ -141,6 +141,7 @@ Graduation: 2026
 - **GitHub:** [Chinmay02-04](https://github.com/Chinmay02-04)
 - **LinkedIn:** [Bandla Chinmay](https://linkedin.com/in/bandla-chinmay)
 - **Email:** chinmaybandla@gmail.com
+- **Phone:** 6300475428
 
 ---
 
