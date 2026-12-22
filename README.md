@@ -1,20 +1,19 @@
 # Chinmay – Personal Portfolio Website
 
-\<p align="center">   \<strong>A Java Spring Boot Portfolio Website\</strong>   \<br/>   A place to showcase my profile, technical skills, education, projects, and resume. \</p>
+<p align="center">
+  <strong>A Java Spring Boot Portfolio Website</strong>
+  <br/>
+  A place to showcase my profile, technical skills, education, projects, and resume.
+</p>
 
-\<p align="center">   \<a href="[https://chinmay-portfolio-jv5n.onrender.com](https://chinmay-portfolio-jv5n.onrender.com)">     \<img src="[https://img.shields.io/badge/Visit_Live_Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Visit_Live_Website-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Live Portfolio Website"/>   \</a> \</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-21-orange?style=flat-square&logo=openjdk](https://img.shields.io/badge/Java-21-orange?style=flat-square\&logo=openjdk)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20Boot-Framework-6DB33F?style=flat-square&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Framework-6DB33F?style=flat-square\&logo=springboot)" />
-&#x20; \<img src="[https://img.shields.io/badge/Thymeleaf-Template%20Engine-005F0F?style=flat-square](https://img.shields.io/badge/Thymeleaf-Template%20Engine-005F0F?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Maven-Build%20Tool-C71A36?style=flat-square&logo=apachemaven](https://img.shields.io/badge/Maven-Build%20Tool-C71A36?style=flat-square\&logo=apachemaven)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange?style=flat-square&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-Framework-6DB33F?style=flat-square&logo=springboot" />
+  <img src="https://img.shields.io/badge/Thymeleaf-Template%20Engine-005F0F?style=flat-square" />
+  <img src="https://img.shields.io/badge/Maven-Build%20Tool-C71A36?style=flat-square&logo=apachemaven" />
+</p>
 
 ---
-
-## About the Portfolio
-
 
 ## About the Portfolio
 
